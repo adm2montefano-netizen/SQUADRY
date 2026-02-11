@@ -1,9 +1,10 @@
-
-import { GoogleGenAI, Type } from "@google/genai";
+import { GoogleGenAI } from "@google/genai";
 import { Project } from "../types";
 
 export const generateDailySummary = async (project: Project): Promise<string> => {
-  const ai = new GoogleGenAI({ apiKey: process.env.API_KEY || '' });
+  // Inicialização correta conforme diretrizes do SDK
+  const apiKey = process.env.API_KEY || '';
+  const ai = new GoogleGenAI({ apiKey });
   
   const tasksSummary = project.tasks
     .filter(t => t.status === 'IN_PROGRESS')
