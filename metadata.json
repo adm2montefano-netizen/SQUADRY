@@ -1,0 +1,8 @@
+{
+  "name": "SQUAD Construction Management",
+  "description": "SaaS application for real-time construction monitoring, daily photo logs, Gantt scheduling, and AI-powered progress reports.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
